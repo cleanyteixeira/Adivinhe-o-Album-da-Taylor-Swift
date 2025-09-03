@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title> Adivinhe o Álbum da Taylor Swift</title>
+<link rel="stylesheet" href="jogotataylorswift.css">
+</head>
+-
+<body>
+       <h1> Qual é o Álbum da Taylor Swift?</h1>
+    <p>Tente adivinhar em qual álbum estou pensando! Inclui regravações.</p>
+    <img src="imagens/d1e083c68a9c1b92ae870fc795f5ca66.jpg" alt="tay" class="imagem-pensando">
+
+    <input type="text" id="palpite" placeholder="Digite o nome do álbum...">
+    <br>
+    <button onclick="verificarPalpite()">Verificar</button>
+    <button id="botaoTentar" onclick="tentarNovamente()">Tentar de novo</button>
+
+    <p id="mensagem"></p>
+    <img id="imagemAlbum" src="" alt="Capa do Álbum">
+    <p id="curiosidade"></p>
+    <p id="linkSpotify"></p>
+    <p id="recorde"></p>
+    <button id="botaoReiniciar" onclick="reiniciarJogo()"> Jogar Novamente</button>
+
+    <!-- Som de acerto -->
+    <audio id="somAcerto" src="https://www.soundjay.com/buttons/sounds/button-3.mp3" preload="auto"></audio>
+
+    <footer>
+        <p>Desenvolvido por <strong>Cleany Teixeira</strong></p>
+        <a href="https://open.spotify.com/intl-pt/artist/06HL4z0CvFAxyc27GXpf02?si=20rl-UkzT9CNGCS2oQW09w" target="_blank">
+            🎧 Ouça Taylor Swift no Spotify
+        </a>
+    </footer>
+
+
+
+    <script src="jogotaylorswift.js"></script>
+
+</body>
+</html>
